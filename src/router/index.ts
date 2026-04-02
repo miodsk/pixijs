@@ -7,15 +7,21 @@ import Motion from "../pages/motion";
 import Gsap from "../pages/gsap";
 import MotionFirst from "../pages/motion/First";
 import GsapFirst from "../pages/gsap/First";
-
+import MotionSecond from "../pages/motion/Second";
+import Live2d from '../pages/live2D'
 export const router = createBrowserRouter([
     {
         path: '/',
         Component: Home,
     },
+
     {
         path: '/fishpool',
         Component: FishPool,
+    },
+    {
+        path: '/live2D',
+        Component: Live2d,
     },
     {
         path: '/train',
@@ -32,6 +38,10 @@ export const router = createBrowserRouter([
             {
                 path: 'first',
                 Component: MotionFirst,
+            },
+            {
+                path: 'second',
+                Component: MotionSecond,
             }
         ]
     },

@@ -311,6 +311,7 @@ export default function SpineBoy() {
     })
 
     if (isLoading) {
+    if (isLoading) {
         return <div>Spine resources loading...</div>
     }
 
@@ -327,4 +328,4 @@ export default function SpineBoy() {
             </Application>
         </div>
     )
-}
+}}
